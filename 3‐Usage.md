@@ -19,6 +19,3 @@ This project is licensed under the MIT License.
 
 [LICENSE](../LICENSE)
 
-<footer>
-&copy; 2026 Campus Event Planner
-</footer>

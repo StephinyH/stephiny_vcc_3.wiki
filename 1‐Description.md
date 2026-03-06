@@ -9,7 +9,3 @@ It allows users to create event listings, manage schedules, and share event info
 - Simplify event organization
 - Help students track campus activities
 - Provide a centralized event management system
-
-<footer>
-&copy; 2026 Campus Event Planner
-</footer>

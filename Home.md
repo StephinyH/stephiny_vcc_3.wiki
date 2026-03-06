@@ -1,4 +1,4 @@
-# Campus Event Planner Wiki
+# Campus Event Planner 
 
 Welcome to the Campus Event Planner.
 

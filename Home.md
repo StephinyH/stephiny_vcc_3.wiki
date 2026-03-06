@@ -1,6 +1,6 @@
 # Campus Event Planner Wiki
 
-Welcome to the Campus Event Planner documentation.
+Welcome to the Campus Event Planner.
 
 This project provides a simple system for managing and organizing events on campus. Students and organizations can use the system to create events, manage schedules, and share event details.
 

@@ -13,7 +13,3 @@ cd campus-event-planner
 ## Run the Application
 
 npm start
-
-<footer>
-&copy; 2026 Campus Event Planner
-</footer>

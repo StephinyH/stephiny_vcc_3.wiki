@@ -4,7 +4,7 @@ Follow these steps to install the Campus Event Planner project.
 
 ## Clone Repository
 
-git clone https://github.com/yourusername/campus-event-planner.git
+git clone 
 
 ## Navigate to the Project Folder
 

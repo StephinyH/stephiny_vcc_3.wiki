@@ -15,3 +15,9 @@ You can contribute by:
 3. Make your changes
 4. Submit a pull request
 
+All pull requests will be reviewed before merging to maintain quality.
+
+## Tips
+
+Use clear comments and descriptive commit messages.
+

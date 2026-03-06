@@ -11,7 +11,3 @@ This project provides a simple system for managing and organizing events on camp
 - Usage
 - Contributing
 - Credits
-
-<footer>
-&copy; 2026 Campus Event Planner
-</footer>

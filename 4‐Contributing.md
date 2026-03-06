@@ -15,6 +15,3 @@ You can contribute by:
 3. Make your changes
 4. Submit a pull request
 
-<footer>
-&copy; 2026 Campus Event Planner
-</footer>
